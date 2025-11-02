@@ -60,4 +60,19 @@ Compare and contrast these two options. Which would _you_ choose and why? What a
 
 ### Response
 
-Add your response here...
+Just thinking about it I would definitely go with the array, as it's much easier to iterate through and use `higher order functions` with. Just looking at the object, having each object keys named as something already defined within (`username`) feels redundant (*we aren't running tests we are coding algorithms, redundancy here is unhealthy*).
+
+#### object analysis
+
+While choosing an object is more organized, as it literally puts it in a dictionary format, we lose the ability to easily filter an element by user id and the username value becomes obsolete 
+
+#### array analysis
+
+While choosing an array allows for more iterative and complex fetching of data, we lose a bit of organization and we have to use `higher order functions` or loops to access very specific information rather than being able to use bracket notation.
+
+#### final decision
+
+After deliberation I still landed on choosing an array, when we code it's not so much about prettiness as it is about functionality, and re-usability. An object is pretty and all but for complex data fetches and user sorting the object syntax gets in the way. Arrays work well enough!
+
+
+
